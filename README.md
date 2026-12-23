@@ -1,35 +1,31 @@
-# Machine learning engineer, software and app developer
+<a href="https://liborvyleta.github.io/en/"><img src="images/banner.webp" width="100%" alt="Machine learning, software and apps. I'm Libor, a machine learning engineer at Blogic."></a>
 
-I'm Libor. I work as a machine learning engineer at Blogic and study for a master's in information technology at Tomas Bata University in Zlín, Czechia. I also build apps for Mac and iPhone, and I like them to feel as if they came with the device.
+I'm Libor, a machine learning engineer and software and app developer from Czechia. I work at Blogic and study for a master's in information technology at Tomas Bata University in Zlín. I like apps that feel as if they came with the device.
+
+**[Website](https://liborvyleta.github.io/en/)** · **[LinkedIn](https://www.linkedin.com/in/libor-vyleta/)** · **[Download Brinkpad for Mac](https://github.com/liborvyleta/Brinkpad/releases/latest)**
+
+## What I'm working on
+
+<img src="images/self-driving-car.webp" width="100%" alt="Self-driving car. Three moments from the simulator: stopping at a stop sign with a map of the planned left turn, waiting at a red light, and braking for a person crossing the road.">
+
+**My master's thesis.** A neural network learns to drive in the CARLA simulator by copying an expert driver. From a camera image, the car's speed and the planned route, it controls the steering, throttle and brake.
+
+A second network spots cars, people, traffic lights and signs. When the first one doesn't react, a safety layer slows the car down or stops it. I measure whether that makes the car safer. The pictures are real frames from my test drives, with labels from the drive logs.
+
+## Projects
+
+<p>
+<a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="49%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a>
+<a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="49%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a>
+</p>
+
+<a href="https://github.com/liborvyleta/smart-home-openhab"><img src="images/smart-home.webp" width="100%" alt="Smart home. One app for the TVs, air conditioning, dishwasher, boiler and solar panels."></a>
+
+- **[Brinkpad](https://github.com/liborvyleta/Brinkpad)** also mutes your microphone in any call when you press a corner. Free and open source.
+- **[Termínovník](https://github.com/liborvyleta/terminovnik)** loads everything from the university system and reminds you before every deadline.
+- **[Smart home in openHAB](https://github.com/liborvyleta/smart-home-openhab)** was my bachelor's thesis. It runs on a Raspberry Pi and includes a temperature sensor I designed and 3D-printed.
 
 I've also worked on a budgeting app in C++ and Qt, a food ordering backend in C#, and a restaurant review site in TypeScript.
-
-**[LinkedIn](https://www.linkedin.com/in/libor-vyleta/)** · **[Download Brinkpad for Mac](https://github.com/liborvyleta/Brinkpad/releases/latest)**
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.png" alt="A finger sliding along the right edge of a MacBook trackpad to change the volume"></a>
-      <h3><a href="https://github.com/liborvyleta/Brinkpad">Brinkpad</a></h3>
-      <p>Slide along the edges of your Mac's trackpad to change volume, brightness and keyboard light. Press a corner to mute your microphone in any call. Free and open source.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.png" alt="Termínovník on two iPhones and an Apple Watch, showing deadlines and a class timetable"></a>
-      <h3><a href="https://github.com/liborvyleta/terminovnik">Termínovník</a></h3>
-      <p>A study planner for iPhone and Apple Watch. It brings in the timetable, exams and grades from the university system and reminds you before every deadline.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <img src="images/thesis-stop.webp" width="100%" alt="View from the self-driving car in the simulator: it has spotted a stop sign and is stopping, and a map shows the planned left turn">
-      <img src="images/thesis-red-light.webp" width="50%" alt="The car waiting at a red light, with the traffic lights and another car marked"><img src="images/thesis-person.webp" width="50%" alt="The car braking for a person crossing the road">
-      <h3>Self-driving car in a simulator</h3>
-      <p>My master's thesis, in progress. A neural network learns to drive in the CARLA simulator by copying an expert driver. From a camera image, the car's speed and the planned route, it controls the steering, throttle and brake.</p>
-      <p>A second network spots cars, people, traffic lights and signs. When the first one doesn't react, a safety layer slows the car down or stops it. I measure whether that makes the car safer.</p>
-      <p><sub>Real frames from my test drives, with labels from the drive logs.</sub></p>
-    </td>
-  </tr>
-</table>
 
 ## What I work with
 
