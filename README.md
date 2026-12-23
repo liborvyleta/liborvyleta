@@ -23,7 +23,4 @@ For my thesis, I'm teaching a car to drive itself in a simulator: a neural netwo
 
 ## What I work with
 
-- **Apple platforms:** Swift, SwiftUI, SwiftData, WidgetKit
-- **Machine learning:** Python, PyTorch, CARLA simulator
-- **Web and backend:** C#, ASP.NET Core, TypeScript, Node.js, PostgreSQL, Docker
-- **Desktop:** C++, Qt
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C873A?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D63ED?logo=docker&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-2C9C46?logo=qt&logoColor=white)
