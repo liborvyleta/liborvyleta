@@ -1,4 +1,4 @@
-<a href="https://liborvyleta.dev/en/"><img src="images/banner.webp" width="100%" alt="Robotics, AI and apps. I'm Libor, a robotics software engineer."></a>
+<a href="https://liborvyleta.dev/en/"><img src="images/banner-robotics.webp" width="100%" alt="Robotics, AI and apps. I'm Libor, a robotics software engineer."></a>
 
 I'm Libor, a robotics software engineer from Czechia. I work on humanoid robots and study for a master's in information technology at Tomas Bata University in Zlín. I also build apps for Mac and iPhone, and I like them to feel as if they came with the device.
 
