@@ -23,4 +23,18 @@ For my thesis, I'm teaching a car to drive itself in a simulator: a neural netwo
 
 ## What I work with
 
-![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C873A?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D63ED?logo=docker&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-2C9C46?logo=qt&logoColor=white)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/swift-dark.svg"><img src="images/tech/swift.svg" width="120" alt="Swift"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/swiftui-dark.svg"><img src="images/tech/swiftui.svg" width="120" alt="SwiftUI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/python-dark.svg"><img src="images/tech/python.svg" width="120" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/pytorch-dark.svg"><img src="images/tech/pytorch.svg" width="120" alt="PyTorch"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/csharp-dark.svg"><img src="images/tech/csharp.svg" width="120" alt="C#"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/aspnet-dark.svg"><img src="images/tech/aspnet.svg" width="120" alt="ASP.NET Core"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/typescript-dark.svg"><img src="images/tech/typescript.svg" width="120" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/nodejs-dark.svg"><img src="images/tech/nodejs.svg" width="120" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/postgresql-dark.svg"><img src="images/tech/postgresql.svg" width="120" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/docker-dark.svg"><img src="images/tech/docker.svg" width="120" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/cpp-dark.svg"><img src="images/tech/cpp.svg" width="120" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech/qt-dark.svg"><img src="images/tech/qt.svg" width="120" alt="Qt"></picture>
+</p>
