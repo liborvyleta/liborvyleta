@@ -1,8 +1,8 @@
-<a href="https://liborvyleta.github.io/en/"><img src="images/banner.webp" width="100%" alt="Machine learning, software and apps. I'm Libor, a machine learning engineer at Blogic."></a>
+<a href="https://liborvyleta.dev/en/"><img src="images/banner.webp" width="100%" alt="Machine learning, software and apps. I'm Libor, a machine learning engineer at Blogic."></a>
 
 I'm Libor, a machine learning engineer and software and app developer from Czechia. I work at Blogic and study for a master's in information technology at Tomas Bata University in Zlín. I like apps that feel as if they came with the device.
 
-**[Website](https://liborvyleta.github.io/en/)** · **[LinkedIn](https://www.linkedin.com/in/libor-vyleta/)** · **[Download Brinkpad for Mac](https://github.com/liborvyleta/Brinkpad/releases/latest)**
+**[Website](https://liborvyleta.dev/en/)** · **[LinkedIn](https://www.linkedin.com/in/libor-vyleta/)** · **[Download Brinkpad for Mac](https://github.com/liborvyleta/Brinkpad/releases/latest)**
 
 ## What I'm working on
 
