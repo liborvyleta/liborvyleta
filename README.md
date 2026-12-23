@@ -15,14 +15,13 @@ A second network spots cars, people, traffic lights and signs. When the first on
 ## Projects
 
 <p>
-<a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="50%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a><a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="50%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a>
+<a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="50%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a><a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="50%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a><a href="https://github.com/liborvyleta/dartcam"><img src="images/dartcam.webp" width="50%" alt="dartcam. Cameras watch a dartboard and keep the score for you."></a><a href="https://github.com/liborvyleta/smart-home-openhab"><img src="images/smart-home.webp" width="50%" alt="Smart home in openHAB. TVs, air conditioning, dishwasher and solar panels in one place."></a>
 </p>
-
-<a href="https://github.com/liborvyleta/smart-home-openhab"><img src="images/smart-home.webp" width="100%" alt="Smart home. One app for the TVs, air conditioning, dishwasher, boiler and solar panels."></a>
 
 - **[Brinkpad](https://github.com/liborvyleta/Brinkpad)** also mutes your microphone in any call when you press a corner. Free and open source.
 - **[Termínovník](https://github.com/liborvyleta/terminovnik)** loads everything from the university system and reminds you before every deadline.
-- **[Smart home in openHAB](https://github.com/liborvyleta/smart-home-openhab)** was my bachelor's thesis. It runs on a Raspberry Pi and includes a temperature sensor I designed and 3D-printed.
+- **[dartcam](https://github.com/liborvyleta/dartcam)** finds each dart with OpenCV and combines the views of up to three cameras. The demo runs without a dartboard.
+- **[Smart home in openHAB](https://github.com/liborvyleta/smart-home-openhab)** was my bachelor's thesis. [openHAB](https://www.openhab.org) is an open-source platform made by its community. I connected the devices in a real house to it, wrote the rules, and designed and 3D-printed a temperature sensor.
 
 I've also worked on a budgeting app in C++ and Qt, a food ordering backend in C#, and a restaurant review site in TypeScript.
 
