@@ -1,6 +1,6 @@
-<a href="https://liborvyleta.dev/en/"><img src="images/banner.webp" width="100%" alt="Machine learning, software and apps. I'm Libor, a machine learning engineer at Blogic."></a>
+<a href="https://liborvyleta.dev/en/"><img src="images/banner.webp" width="100%" alt="Robotics, AI and apps. I'm Libor, a robotics software engineer."></a>
 
-I'm Libor, a machine learning engineer and software and app developer from Czechia. I work at Blogic and study for a master's in information technology at Tomas Bata University in Zlín. I like apps that feel as if they came with the device.
+I'm Libor, a robotics software engineer from Czechia. I work on humanoid robots and study for a master's in information technology at Tomas Bata University in Zlín. I also build apps for Mac and iPhone, and I like them to feel as if they came with the device.
 
 **[Website](https://liborvyleta.dev/en/)** · **[LinkedIn](https://www.linkedin.com/in/libor-vyleta/)** · **[Download Brinkpad for Mac](https://github.com/liborvyleta/Brinkpad/releases/latest)**
 
