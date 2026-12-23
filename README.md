@@ -15,8 +15,7 @@ A second network spots cars, people, traffic lights and signs. When the first on
 ## Projects
 
 <p>
-<a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="49%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a>
-<a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="49%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a>
+<a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="50%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a><a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="50%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a>
 </p>
 
 <a href="https://github.com/liborvyleta/smart-home-openhab"><img src="images/smart-home.webp" width="100%" alt="Smart home. One app for the TVs, air conditioning, dishwasher, boiler and solar panels."></a>
