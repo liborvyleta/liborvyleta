@@ -1,4 +1,4 @@
-# Machine learning engineer and app developer
+# Machine learning engineer, software and app developer
 
 I'm Libor. I work as a machine learning engineer at Blogic and study for a master's in information technology at Tomas Bata University in Zlín, Czechia. I also build apps for Mac and iPhone, and I like them to feel as if they came with the device.
 
@@ -21,10 +21,12 @@ I've also worked on a budgeting app in C++ and Qt, a food ordering backend in C#
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <img src="images/thesis.svg" width="100%" alt="Illustration of a street seen from a self-driving car: the car ahead, a pedestrian and a green light are marked, and the planned path is drawn on the road">
+      <img src="images/thesis-stop.webp" width="100%" alt="View from the self-driving car in the simulator: it has spotted a stop sign and is stopping, and a map shows the planned left turn">
+      <img src="images/thesis-red-light.webp" width="50%" alt="The car waiting at a red light, with the traffic lights and another car marked"><img src="images/thesis-person.webp" width="50%" alt="The car braking for a person crossing the road">
       <h3>Self-driving car in a simulator</h3>
-      <p>My master's thesis, in progress. A neural network learns to drive in the CARLA simulator by copying an expert driver. From a camera image, the car's speed and the next turn, it controls the steering, throttle and brake 20 times a second.</p>
-      <p>A second network spots cars, people and traffic lights, and a safety layer brakes when the first one doesn't. I measure whether that layer makes the car safer. <sub>The picture is an illustration.</sub></p>
+      <p>My master's thesis, in progress. A neural network learns to drive in the CARLA simulator by copying an expert driver. From a camera image, the car's speed and the planned route, it controls the steering, throttle and brake.</p>
+      <p>A second network spots cars, people, traffic lights and signs. When the first one doesn't react, a safety layer slows the car down or stops it. I measure whether that makes the car safer.</p>
+      <p><sub>Real frames from my test drives, with labels from the drive logs.</sub></p>
     </td>
   </tr>
 </table>
