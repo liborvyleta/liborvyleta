@@ -15,9 +15,11 @@ A second network spots cars, people, traffic lights and signs. When the first on
 ## Projects
 
 <p>
+<a href="https://github.com/liborvyleta/Puckpad"><img src="images/puckpad.webp" width="100%" alt="Puckpad. Air hockey on your Mac's trackpad, against the computer or a friend on the same trackpad."></a>
 <a href="https://github.com/liborvyleta/Brinkpad"><img src="images/brinkpad.webp" width="50%" alt="Brinkpad. Slide along the edges of your Mac's trackpad to change volume and brightness."></a><a href="https://github.com/liborvyleta/terminovnik"><img src="images/terminovnik.webp" width="50%" alt="Termínovník. A study planner for iPhone and Apple Watch, with timetable, exams and grades."></a><a href="https://github.com/liborvyleta/dartcam"><img src="images/dartcam.webp" width="50%" alt="dartcam. Cameras watch a dartboard and keep the score for you."></a><a href="https://github.com/liborvyleta/smart-home-openhab"><img src="images/smart-home.webp" width="50%" alt="Smart home in openHAB. TVs, air conditioning, dishwasher and solar panels in one place."></a>
 </p>
 
+- **[Puckpad](https://github.com/liborvyleta/Puckpad)** taps back into your finger with every hit. Free and open source.
 - **[Brinkpad](https://github.com/liborvyleta/Brinkpad)** also mutes your microphone in any call when you press a corner. Free and open source.
 - **[Termínovník](https://github.com/liborvyleta/terminovnik)** loads everything from the university system and reminds you before every deadline.
 - **[dartcam](https://github.com/liborvyleta/dartcam)** finds each dart with OpenCV and combines the views of up to three cameras. The demo runs without a dartboard.
